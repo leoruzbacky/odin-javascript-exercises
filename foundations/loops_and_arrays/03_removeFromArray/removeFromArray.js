@@ -1,4 +1,11 @@
-const removeFromArray = function() {
+const removeFromArray = function(arr, ...nums) {
+    result = [];
+    for (i=0; i < arr.length; i++){
+        if (!nums.includes(arr[i])) {
+            result.push(arr[i])
+        }
+    }
+    return result
 };
 
 // Do not edit below this line
